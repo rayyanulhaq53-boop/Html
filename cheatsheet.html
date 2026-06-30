@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CatPhotoApp</title>
+</head>
+
+<body>
+    <h2>CatPhotoApp</h2> 
+    <!--this is a way to add headings-->
+    <main> 
+    <!--main work done here-->
+        <h3>Cat Photos</h3> 
+        <!--another heading this will be smaller--> 
+        <p>click here to view more <a href="https://www.google.com", target = "_blank">cat photos</a></p>
+        <!--above we added a p meaning paragraph and then we added a link 
+        and added target = blank for it to open it in a new page-->
+
+        <a href="#" target="_blank"><img src="cat.jpg" alt="cat photo"></a>
+        <!--just type in img and this is how you enter an image-->
+
+        <!--you can also create an image a link for example putting a tag 
+        before and after it and adding # in the href as it opens the same thing
+        again and as i have entered target blank it opens in  new tab-->
+
+        <!--anything inside a "a" tag becomes a link it can be a text "p"
+        or a "img"-->
+
+        <!--if the img and a tag are together they are inline tags and dont
+        make the whole line their so enter break by br-->
+        <div class="lists">
+        <h3>Cat Lists</h3>
+        <p>Things cats <em>love:</em></p> 
+        <!--em is for italic-->
+        <ul> <!--ul stands for unordered list-->
+            <li>Pizza</li> <!--li stands for list item-->
+            <li>Meat</li>
+            <li>Milk</li>
+        </ul>
+        <p>Things cat <strong>hate:</strong></p> 
+        <!--strong is for bold-->
+        <ol> <!--ol stands for ordered list-->
+            <li>water</li>
+            <li>Banana</li>
+            <li>custard</li>
+        </ol>
+        </div>
+        <form action="">  
+            <!--used to enter data and submit at the 
+            location specified by the action-->
+            <input type="text" placeholder="cat folder url" required><br>
+            <!--required makes it compulsory to enter it prior to sumission-->
+            
+            <label for="indoor"><input type="radio" id="indoor" name="io">Indoor</label><br>
+            <label for="outdoor"><input type="radio" id="outdoor" name="io" >Outdoor</label><br>
+            <!--to make the test part of the selecing button put
+            it inside label-->
+            <!--now to make it a group meaning if i select one the other
+            deselects i will add name and make their name same-->
+
+            <label for="loving"><input id=loving type="checkbox" name="traits">Loving</label><br>
+            <label for="lazy"><input id=lazy type="checkbox" name="traits">Lazy</label><br>
+            <label for="energetic"><input id=energetic type="checkbox" name="energetic" >Loving</label><br>
+            <!--if i say checked it automatically makes it checked-->
+            <!--you can do and undo checkbox but not radio-->
+
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+
+    <footer>
+        <p><small>No Copyright</small></p>
+    </footer>
+</body>
+</html>
