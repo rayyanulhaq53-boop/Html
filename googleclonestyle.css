@@ -1,0 +1,54 @@
+.container{
+    margin-top: 100px;
+}
+
+.logo{
+    width: 300px;
+    display: block;
+    margin-bottom: 5px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.searchbar{
+    width: 400px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border: 1px solid #dfe1e5;
+    border-radius: 24px;
+
+}
+
+.buttons{
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.gs{
+    border: 0px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.fl{
+    border: 0px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+    padding-left: 10px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+
